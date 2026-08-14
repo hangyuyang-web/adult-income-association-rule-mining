@@ -1,0 +1,677 @@
+antecedents_str,consequents_str,support,confidence,lift,strength
+age_group=Youth(<=25),"race=White, income=<=50K, workclass=Private, marital.status=Never-married",0.12120508311490095,0.6457486300159095,3.04573051017989,Weak
+"age_group=Youth(<=25), income=<=50K","race=White, workclass=Private, marital.status=Never-married",0.12120508311490095,0.6586729174179589,2.974043903829193,Moderate
+relationship=Own-child,"income=<=50K, workclass=Private, marital.status=Never-married",0.11131756196290521,0.7519049753473779,2.946517234689198,Strong
+"age_group=Youth(<=25), race=White","income=<=50K, workclass=Private, marital.status=Never-married",0.12120508311490095,0.748258910282671,2.9322292675867145,Moderate
+relationship=Own-child,"income=<=50K, race=White, marital.status=Never-married",0.10932678589203358,0.7384580905423578,2.92500833103642,Moderate
+age_group=Youth(<=25),"income=<=50K, workclass=Private, marital.status=Never-married",0.14001791698463784,0.7459784337988333,2.923292681870113,Moderate
+"age_group=Youth(<=25), workclass=Private","income=<=50K, race=White, marital.status=Never-married",0.12120508311490095,0.7275443138816968,2.8817792188303932,Moderate
+"age_group=Youth(<=25), income=<=50K, race=White","workclass=Private, marital.status=Never-married",0.12120508311490095,0.7634273772204807,2.8725265570596843,Strong
+"relationship=Own-child, workclass=Private","income=<=50K, marital.status=Never-married",0.11131756196290521,0.880115424973767,2.8704467907460627,Strong
+"relationship=Own-child, income=<=50K","workclass=Private, marital.status=Never-married",0.11131756196290521,0.7628467485220555,2.8703418419108906,Strong
+"age_group=Youth(<=25), income=<=50K","workclass=Private, marital.status=Never-married",0.14001791698463784,0.7609087630724847,2.8630498389814756,Strong
+age_group=Youth(<=25),"income=<=50K, race=White, marital.status=Never-married",0.13553867082517668,0.7221141948028991,2.860270694856693,Moderate
+"relationship=Own-child, race=White","income=<=50K, marital.status=Never-married",0.10932678589203358,0.8758639021796917,2.8565806890805896,Strong
+relationship=Own-child,"income=<=50K, marital.status=Never-married",0.12913500779720627,0.8722545943523083,2.8448091352866816,Strong
+"relationship=Own-child, income=<=50K","race=White, marital.status=Never-married",0.10932678589203358,0.7492041837198727,2.81444159206447,Moderate
+"relationship=Husband, income=<=50K, workclass=Private","marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), sex=Male",0.10083280798964797,0.6434469616769003,2.8113725685677147,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, sex=Male","work_hours=Full-Time(20-40h), relationship=Husband",0.10083280798964797,0.6328613077884215,2.8004414851615382,Weak
+"relationship=Husband, work_hours=Full-Time(20-40h), workclass=Private","marital.status=Married-civ-spouse, income=<=50K, sex=Male",0.10083280798964797,0.6371069182389938,2.790143186400034,Weak
+"marital.status=Married-civ-spouse, workclass=Private, work_hours=Full-Time(20-40h), sex=Male","income=<=50K, relationship=Husband",0.10083280798964797,0.6275036134627298,2.789429410937052,Weak
+"age_group=Youth(<=25), income=<=50K, workclass=Private","race=White, marital.status=Never-married",0.12120508311490095,0.7400729335494327,2.7801393673496637,Moderate
+"age_group=Youth(<=25), income=<=50K","race=White, marital.status=Never-married",0.13553867082517668,0.7365668950595023,2.7669686713446766,Moderate
+"relationship=Own-child, income=<=50K, workclass=Private",marital.status=Never-married,0.11131756196290521,0.8908656399362719,2.7648851325341677,Strong
+"relationship=Own-child, income=<=50K, race=White",marital.status=Never-married,0.10932678589203358,0.8893387314439946,2.760146228708738,Strong
+"relationship=Own-child, income=<=50K",marital.status=Never-married,0.12913500779720627,0.8849477035015916,2.746518261336059,Strong
+"age_group=Youth(<=25), workclass=Private","income=<=50K, marital.status=Never-married",0.14001791698463784,0.8404700258912566,2.7411455589586176,Strong
+"age_group=Youth(<=25), race=White, workclass=Private","income=<=50K, marital.status=Never-married",0.12120508311490095,0.8389986219568213,2.7363466580626166,Strong
+age_group=Youth(<=25),"income=<=50K, marital.status=Never-married",0.1573044892000398,0.8380767191090684,2.733339923950678,Strong
+"age_group=Youth(<=25), race=White","income=<=50K, marital.status=Never-married",0.13553867082517668,0.8367472347398607,2.7290038857076793,Strong
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h)","income=<=50K, marital.status=Never-married",0.10053419157901722,0.8229223248234655,2.683914722200458,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), sex=Male",0.1374962672948671,0.6112094395280236,2.6705191791729637,Weak
+"marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), sex=Male","income=<=50K, relationship=Husband",0.1374962672948671,0.6007538416932443,2.670519179172963,Weak
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male","work_hours=Full-Time(20-40h), relationship=Husband",0.1374962672948671,0.6021505376344086,2.6645448618064074,Weak
+"work_hours=Full-Time(20-40h), relationship=Husband","marital.status=Married-civ-spouse, income=<=50K, sex=Male",0.1374962672948671,0.6084275436793423,2.6645448618064074,Weak
+"age_group=Youth(<=25), income=<=50K, workclass=Private",marital.status=Never-married,0.14001791698463784,0.8549432739059967,2.6533966977914565,Strong
+"age_group=Youth(<=25), income=<=50K",marital.status=Never-married,0.1573044892000398,0.8548503425892535,2.6531082767271665,Strong
+"age_group=Youth(<=25), income=<=50K, race=White",marital.status=Never-married,0.13553867082517668,0.8537095088819227,2.649567592234813,Strong
+"age_group=Youth(<=25), race=White, income=<=50K, workclass=Private",marital.status=Never-married,0.12120508311490095,0.8535046728971962,2.64893186452977,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), race=White","marital.status=Married-civ-spouse, income=<=50K, sex=Male",0.12037559308537112,0.6041631973355537,2.6458696025132595,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private, sex=Male",0.10083280798964797,0.7329956584659914,2.5987244030709933,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h), income=<=50K",marital.status=Never-married,0.10053419157901722,0.8363234888214187,2.5956084470794707,Strong
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h), sex=Male","relationship=Husband, workclass=Private",0.10083280798964797,0.7196305943641961,2.580174456762135,Moderate
+"relationship=Husband, work_hours=Full-Time(20-40h), workclass=Private","marital.status=Married-civ-spouse, income=<=50K",0.10086598759082915,0.6373165618448637,2.5069281985698706,Weak
+"relationship=Husband, work_hours=Full-Time(20-40h), workclass=Private, sex=Male","marital.status=Married-civ-spouse, income=<=50K",0.10083280798964797,0.6372405116376599,2.506629049888728,Weak
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private, sex=Male",0.15654135837287236,0.6958702064896756,2.4671017707790064,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male","relationship=Husband, workclass=Private",0.15654135837287236,0.6855565242662017,2.458004768600887,Moderate
+"relationship=Husband, income=<=50K, race=White","marital.status=Married-civ-spouse, workclass=Private, sex=Male",0.1397524801751883,0.691285081240768,2.45084590795383,Moderate
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private, sex=Male","relationship=Husband, race=White",0.1129433624207837,0.9202487158691538,2.4507710566033776,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White, sex=Male","relationship=Husband, workclass=Private",0.1397524801751883,0.6826580226904376,2.4476124370529506,Moderate
+"relationship=Husband, income=<=50K, workclass=Private","marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h)",0.10086598759082915,0.6436586915096336,2.4444593376271233,Weak
+"relationship=Husband, income=<=50K, workclass=Private, sex=Male","marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h)",0.10083280798964797,0.6435832274459976,2.444172743446941,Weak
+"relationship=Husband, income=>50K, workclass=Private","marital.status=Married-civ-spouse, race=White, sex=Male",0.1129433624207837,0.9242465381482488,2.4413555138694187,Strong
+"marital.status=Married-civ-spouse, income=>50K, sex=Male","relationship=Husband, race=White",0.17319751816583165,0.9162717219589257,2.440179679077499,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private, race=White, sex=Male",0.1397524801751883,0.6212389380530974,2.4335222711180533,Weak
+"income=>50K, relationship=Husband","marital.status=Married-civ-spouse, race=White, sex=Male",0.17319751816583165,0.9194997357759379,2.4288170496538997,Strong
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male","relationship=Husband, workclass=Private, race=White",0.1397524801751883,0.6120313862249346,2.4197840678779095,Weak
+"marital.status=Married-civ-spouse, income=>50K, race=White, sex=Male",relationship=Husband,0.17319751816583165,0.9961832061068703,2.4102083686967135,Strong
+"marital.status=Married-civ-spouse, income=>50K, sex=Male",relationship=Husband,0.18822787750091244,0.9957872564507635,2.409250391119014,Strong
+"workclass=Private, race=White, sex=Male, marital.status=Married-civ-spouse, income=>50K",relationship=Husband,0.1129433624207837,0.9956127522667447,2.4088281882128455,Strong
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private, sex=Male",relationship=Husband,0.12213411194797438,0.9951338199513382,2.4076694388306477,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, sex=Male",0.1374962672948671,0.9995176073323685,2.3948216207480924,Strong
+"relationship=Husband, income=>50K, workclass=Private","marital.status=Married-civ-spouse, sex=Male",0.12213411194797438,0.9994569644311702,2.3946763217259748,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, race=White","marital.status=Married-civ-spouse, sex=Male",0.12037559308537112,0.9994490358126723,2.394657324935061,Strong
+"relationship=Husband, income=>50K, workclass=Private, race=White","marital.status=Married-civ-spouse, sex=Male",0.1129433624207837,0.9994128009395186,2.394570506997071,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, workclass=Private","marital.status=Married-civ-spouse, sex=Male",0.10083280798964797,0.9993423216047354,2.394401640102164,Strong
+"income=>50K, relationship=Husband","marital.status=Married-civ-spouse, sex=Male",0.18822787750091244,0.9992954025013211,2.394289222989691,Strong
+"relationship=Husband, income=>50K, race=White","marital.status=Married-civ-spouse, sex=Male",0.17319751816583165,0.9992343032159264,2.394142830481343,Strong
+"work_hours=Full-Time(20-40h), relationship=Husband","marital.status=Married-civ-spouse, income=<=50K",0.13752944689604832,0.6085743649977977,2.39386880536004,Weak
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, sex=Male",0.22475861840140682,0.9991150442477876,2.3938570886862287,Strong
+"work_hours=Full-Time(20-40h), relationship=Husband, sex=Male","marital.status=Married-civ-spouse, income=<=50K",0.1374962672948671,0.6085168869309838,2.393642711460836,Weak
+"relationship=Husband, income=<=50K, race=White","marital.status=Married-civ-spouse, sex=Male",0.20196423238992667,0.9990152634170358,2.3936180160685305,Strong
+"relationship=Husband, income=<=50K, workclass=Private","marital.status=Married-civ-spouse, sex=Male",0.15654135837287236,0.9989413508363328,2.3934409231939133,Strong
+"relationship=Husband, workclass=Private, race=White, income=<=50K","marital.status=Married-civ-spouse, sex=Male",0.1397524801751883,0.9988143229784207,2.3931365673143032,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White, sex=Male",relationship=Husband,0.20196423238992667,0.986547811993517,2.3868960829792574,Strong
+"workclass=Private, race=White, sex=Male, marital.status=Married-civ-spouse, income=<=50K",relationship=Husband,0.1397524801751883,0.9852631578947368,2.3837879357621796,Strong
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male",relationship=Husband,0.22475861840140682,0.984306887532694,2.381474294240015,Strong
+"race=White, sex=Male, marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), income=<=50K",relationship=Husband,0.12037559308537112,0.9842647856755291,2.381372431201314,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), race=White","marital.status=Married-civ-spouse, income=<=50K",0.12040877268655231,0.6043297252289759,2.377172225094767,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, sex=Male",relationship=Husband,0.15654135837287236,0.9825072886297377,2.3771202674810676,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), race=White, sex=Male","marital.status=Married-civ-spouse, income=<=50K",0.12037559308537112,0.6042638241172552,2.3769129985734736,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h), sex=Male",relationship=Husband,0.1374962672948671,0.9812929197253136,2.374182171277292,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, race=White, sex=Male",0.20196423238992667,0.897787610619469,2.371465451048219,Strong
+"workclass=Private, sex=Male, marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), income=<=50K",relationship=Husband,0.10083280798964797,0.9790592783505154,2.368778003548702,Strong
+"relationship=Husband, income=<=50K, workclass=Private","marital.status=Married-civ-spouse, race=White, sex=Male",0.1397524801751883,0.8918060554732161,2.3556654431119424,Strong
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male","relationship=Husband, race=White",0.20196423238992667,0.8844812554489974,2.3555165289367617,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, sex=Male","relationship=Husband, race=White",0.1397524801751883,0.8771345272802998,2.33595100448007,Strong
+"marital.status=Married-civ-spouse, income=>50K, race=White, sex=Male","relationship=Husband, workclass=Private",0.1129433624207837,0.649618320610687,2.329151387685641,Weak
+"income=<=50K, relationship=Husband","work_hours=Full-Time(20-40h), marital.status=Married-civ-spouse",0.13752944689604832,0.6113569321533924,2.321785103096156,Weak
+"income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h)",0.1374962672948671,0.6112996017111668,2.3215673760046442,Weak
+"marital.status=Married-civ-spouse, income=>50K, sex=Male","relationship=Husband, workclass=Private",0.12213411194797438,0.646129541864139,2.3166426674093845,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private",0.10086598759082915,0.733236854799807,2.3152462615831726,Moderate
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, workclass=Private",0.10083280798964797,0.7331724969843184,2.3150430473138157,Moderate
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, race=White, sex=Male",0.12037559308537112,0.875060299083454,2.311432283442263,Strong
+"relationship=Husband, income=>50K, race=White","marital.status=Married-civ-spouse, workclass=Private, sex=Male",0.1129433624207837,0.6516079632465543,2.3101767326535585,Moderate
+"income=>50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private, sex=Male",0.12213411194797438,0.648405848159239,2.2988241215940834,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h), sex=Male","relationship=Husband, race=White",0.12037559308537112,0.8591049017286289,2.287935197773186,Strong
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","relationship=Husband, workclass=Private",0.10086598759082915,0.6354515050167223,2.27835747200797,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","relationship=Husband, workclass=Private, sex=Male",0.10083280798964797,0.635242474916388,2.277878994825106,Weak
+"marital.status=Married-civ-spouse, income=<=50K, race=White","relationship=Husband, workclass=Private",0.13978565977636948,0.6201972618872368,2.223664677137691,Weak
+"marital.status=Married-civ-spouse, income=<=50K, race=White","relationship=Husband, workclass=Private, sex=Male",0.1397524801751883,0.6200500515236272,2.2234013685747294,Weak
+"marital.status=Married-civ-spouse, income=<=50K","relationship=Husband, workclass=Private",0.15657453797405355,0.6158966327329679,2.2082451360860005,Weak
+"marital.status=Married-civ-spouse, income=<=50K","relationship=Husband, workclass=Private, sex=Male",0.15654135837287236,0.6157661185069173,2.2080398626626985,Weak
+"relationship=Husband, income=>50K, workclass=Private","marital.status=Married-civ-spouse, race=White",0.1129433624207837,0.9242465381482488,2.2020447757509936,Strong
+"relationship=Husband, income=>50K, workclass=Private, sex=Male","marital.status=Married-civ-spouse, race=White",0.1129433624207837,0.9242465381482488,2.2020447757509936,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private",0.15657453797405355,0.6960176991150443,2.197724194198881,Moderate
+"income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, workclass=Private",0.15654135837287236,0.695972857353592,2.1975826032247157,Moderate
+"income=>50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, race=White",0.17319751816583165,0.9194997357759379,2.190735378383478,Strong
+"income=>50K, relationship=Husband","marital.status=Married-civ-spouse, race=White",0.17319751816583165,0.9194997357759379,2.190735378383478,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, race=White, workclass=Private",0.13978565977636948,0.621386430678466,2.189125147190916,Weak
+"income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, workclass=Private, race=White",0.1397524801751883,0.6213305797315238,2.18892838603488,Weak
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private","relationship=Husband, race=White, sex=Male",0.1129433624207837,0.8212303980699638,2.1872625457255777,Strong
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private","relationship=Husband, race=White",0.1129433624207837,0.8212303980699638,2.187069273432061,Strong
+"income=>50K, workclass=Private, sex=Male","relationship=Husband, marital.status=Married-civ-spouse, race=White",0.1129433624207837,0.8196484469058513,2.1845936099483065,Strong
+"income=>50K, workclass=Private, sex=Male","relationship=Husband, race=White",0.11300972162314608,0.8201300264868769,2.1841388060694515,Strong
+"relationship=Husband, income=<=50K, race=White","marital.status=Married-civ-spouse, workclass=Private",0.13978565977636948,0.6914492040045953,2.1832988537972233,Moderate
+"relationship=Husband, income=<=50K, race=White, sex=Male","marital.status=Married-civ-spouse, workclass=Private",0.1397524801751883,0.6913985554826001,2.1831389275736073,Moderate
+"income=>50K, sex=Male","relationship=Husband, marital.status=Married-civ-spouse, race=White",0.17319751816583165,0.8163903659680951,2.1759099080219686,Strong
+"income=>50K, sex=Male","race=White, relationship=Husband",0.17333023657055643,0.817015952455427,2.175845523641788,Strong
+"marital.status=Married-civ-spouse, income=>50K","relationship=Husband, race=White, sex=Male",0.17319751816583165,0.8160075035172737,2.173351904251247,Strong
+"marital.status=Married-civ-spouse, income=>50K","race=White, relationship=Husband",0.17319751816583165,0.8160075035172737,2.173159861138739,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White",relationship=Husband,0.20199741199110788,0.8962166936552334,2.1683451015553565,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White","relationship=Husband, sex=Male",0.20196423238992667,0.8960694832916237,2.168162986265755,Strong
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private, race=White","relationship=Husband, sex=Male",0.1129433624207837,0.892735378966693,2.160095663670292,Strong
+"income=>50K, marital.status=Married-civ-spouse, race=White, workclass=Private",relationship=Husband,0.1129433624207837,0.892735378966693,2.1599222595068763,Strong
+"marital.status=Married-civ-spouse, income=>50K, race=White","relationship=Husband, sex=Male",0.17319751816583165,0.8912412497865801,2.156480413240024,Strong
+"marital.status=Married-civ-spouse, income=>50K, race=White",relationship=Husband,0.17319751816583165,0.8912412497865801,2.1563072992949937,Strong
+"income=>50K, race=White, sex=Male",relationship=Husband,0.17333023657055643,0.8905557449710195,2.1546487595473676,Strong
+"income=>50K, race=White, sex=Male","marital.status=Married-civ-spouse, relationship=Husband",0.17319751816583165,0.889873849301057,2.154555586767718,Strong
+"income=>50K, workclass=Private, race=White, sex=Male","marital.status=Married-civ-spouse, relationship=Husband",0.1129433624207837,0.8887728459530027,2.1518898460939546,Strong
+"income=>50K, race=White, workclass=Private, sex=Male",relationship=Husband,0.11300972162314608,0.8892950391644908,2.15159855385555,Strong
+"marital.status=Married-civ-spouse, race=White, income=<=50K, workclass=Private",relationship=Husband,0.13978565977636948,0.8884436946436102,2.1495387744130823,Strong
+"marital.status=Married-civ-spouse, workclass=Private, race=White, income=<=50K","relationship=Husband, sex=Male",0.1397524801751883,0.8882328131590046,2.1492010882947366,Strong
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private","relationship=Husband, sex=Male",0.12213411194797438,0.8880579010856453,2.148777864548833,Strong
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private",relationship=Husband,0.12213411194797438,0.8880579010856453,2.1486053689347564,Strong
+"income=>50K, sex=Male","marital.status=Married-civ-spouse, relationship=Husband",0.18822787750091244,0.8872380356584297,2.1481737754425945,Strong
+"income=>50K, sex=Male",relationship=Husband,0.18836059590563722,0.8878636221457616,2.148135322136237,Strong
+"income=>50K, workclass=Private, sex=Male","marital.status=Married-civ-spouse, relationship=Husband",0.12213411194797438,0.8863472188779196,2.1460169368381763,Strong
+"marital.status=Married-civ-spouse, income=>50K","relationship=Husband, sex=Male",0.18822787750091244,0.8868219477880256,2.1457873060680237,Strong
+"income=>50K, workclass=Private, sex=Male",relationship=Husband,0.12220047115033678,0.8868287984589454,2.1456316253314727,Strong
+"marital.status=Married-civ-spouse, income=>50K",relationship=Husband,0.18822787750091244,0.8868219477880256,2.1456150505244684,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband",marital.status=Married-civ-spouse,0.13752944689604832,0.9997588036661843,2.143234268702975,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband, sex=Male",marital.status=Married-civ-spouse,0.1374962672948671,0.9997587454764776,2.143234143958714,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, race=White",marital.status=Married-civ-spouse,0.12040877268655231,0.9997245179063362,2.143160768559575,Strong
+"race=White, relationship=Husband, sex=Male, work_hours=Full-Time(20-40h), income=<=50K",marital.status=Married-civ-spouse,0.12037559308537112,0.99972444199504,2.1431606058246326,Strong
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, workclass=Private",marital.status=Married-civ-spouse,0.10086598759082915,0.9996711608023676,2.143046384196782,Strong
+"workclass=Private, relationship=Husband, sex=Male, work_hours=Full-Time(20-40h), income=<=50K",marital.status=Married-civ-spouse,0.10083280798964797,0.9996710526315791,2.1430461523055095,Strong
+"relationship=Husband, income=>50K, workclass=Private, sex=Male",marital.status=Married-civ-spouse,0.12213411194797438,0.9994569644311702,2.142587200440361,Strong
+"relationship=Husband, income=>50K, workclass=Private",marital.status=Married-civ-spouse,0.12213411194797438,0.9994569644311702,2.142587200440361,Strong
+"workclass=Private, race=White, relationship=Husband, sex=Male, income=>50K",marital.status=Married-civ-spouse,0.1129433624207837,0.9994128009395186,2.142492524896234,Strong
+"relationship=Husband, race=White, workclass=Private, income=>50K",marital.status=Married-civ-spouse,0.1129433624207837,0.9994128009395186,2.142492524896234,Strong
+"income=>50K, relationship=Husband",marital.status=Married-civ-spouse,0.18822787750091244,0.9992954025013211,2.142240851837778,Strong
+"income=>50K, relationship=Husband, sex=Male",marital.status=Married-civ-spouse,0.18822787750091244,0.9992954025013211,2.142240851837778,Strong
+"income=<=50K, relationship=Husband",marital.status=Married-civ-spouse,0.224791798002588,0.9992625368731564,2.142170396103568,Strong
+"income=<=50K, relationship=Husband, sex=Male",marital.status=Married-civ-spouse,0.22475861840140682,0.9992624280867385,2.142170162892539,Strong
+"race=White, income=>50K, relationship=Husband",marital.status=Married-civ-spouse,0.17319751816583165,0.9992343032159264,2.142109870163227,Strong
+"relationship=Husband, income=>50K, race=White, sex=Male",marital.status=Married-civ-spouse,0.17319751816583165,0.9992343032159264,2.142109870163227,Strong
+"race=White, income=<=50K, relationship=Husband",marital.status=Married-civ-spouse,0.20199741199110788,0.9991793861808633,2.141992141696069,Strong
+"relationship=Husband, income=<=50K, race=White, sex=Male",marital.status=Married-civ-spouse,0.20196423238992667,0.9991792514773473,2.1419918529252273,Strong
+"relationship=Husband, income=<=50K, workclass=Private",marital.status=Married-civ-spouse,0.15657453797405355,0.9991530806690662,2.1419357492200715,Strong
+"relationship=Husband, income=<=50K, workclass=Private, sex=Male",marital.status=Married-civ-spouse,0.15654135837287236,0.999152901313003,2.141935364725272,Strong
+"relationship=Husband, race=White, income=<=50K, workclass=Private",marital.status=Married-civ-spouse,0.13978565977636948,0.9990514583827365,2.141717896308222,Strong
+"workclass=Private, race=White, relationship=Husband, sex=Male, income=<=50K",marital.status=Married-civ-spouse,0.1397524801751883,0.9990512333965844,2.1417174139938586,Strong
+"income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, race=White",0.20199741199110788,0.8979351032448378,2.139357002110369,Strong
+"marital.status=Married-civ-spouse, income=<=50K",relationship=Husband,0.224791798002588,0.8842338814930828,2.139353371945093,Strong
+"income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, race=White",0.20196423238992667,0.8979200472046024,2.1393211306481827,Strong
+"marital.status=Married-civ-spouse, income=<=50K","relationship=Husband, sex=Male",0.22475861840140682,0.8841033672670322,2.1392093277184556,Strong
+"relationship=Husband, income=<=50K, workclass=Private","marital.status=Married-civ-spouse, race=White",0.13978565977636948,0.8920177853059496,2.1252588167064044,Strong
+"relationship=Husband, income=<=50K, workclass=Private, sex=Male","marital.status=Married-civ-spouse, race=White",0.1397524801751883,0.8919949174078781,2.125204333261347,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White, work_hours=Full-Time(20-40h)",relationship=Husband,0.12040877268655231,0.8780546818291798,2.1244031512924177,Strong
+"marital.status=Married-civ-spouse, income=<=50K, race=White, work_hours=Full-Time(20-40h)","relationship=Husband, sex=Male",0.12037559308537112,0.8778127268328091,2.1239882605984293,Strong
+"marital.status=Married-civ-spouse, income=<=50K","race=White, relationship=Husband",0.20199741199110788,0.7945706081962935,2.1160699443693636,Strong
+"marital.status=Married-civ-spouse, income=<=50K","relationship=Husband, race=White, sex=Male",0.20196423238992667,0.7944400939702428,2.1159093312273902,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private",relationship=Husband,0.15657453797405355,0.8738888888888889,2.114324253208816,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private","relationship=Husband, sex=Male",0.15654135837287236,0.8737037037037038,2.1140459156973286,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, marital.status=Married-civ-spouse",relationship=Husband,0.13752944689604832,0.8664297658862876,2.0962773311428773,Strong
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","relationship=Husband, sex=Male",0.1374962672948671,0.866220735785953,2.0959398487357768,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","marital.status=Married-civ-spouse, race=White",0.12040877268655231,0.8753014954172698,2.0854317605044344,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, race=White",0.12037559308537112,0.8752714113389626,2.085360084296047,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private","relationship=Husband, race=White",0.13978565977636948,0.7801851851851852,2.0777592379867715,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private","relationship=Husband, race=White, sex=Male",0.1397524801751883,0.78,2.0774496288441147,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, work_hours=Full-Time(20-40h)",relationship=Husband,0.10086598759082915,0.8544125913434513,2.067202463715202,Strong
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, work_hours=Full-Time(20-40h)","relationship=Husband, sex=Male",0.10083280798964797,0.8541315345699831,2.066688368690167,Strong
+"relationship=Husband, income=>50K, race=White","marital.status=Married-civ-spouse, workclass=Private",0.1129433624207837,0.6516079632465543,2.057497370800199,Moderate
+"relationship=Husband, income=>50K, race=White, sex=Male","marital.status=Married-civ-spouse, workclass=Private",0.1129433624207837,0.6516079632465543,2.057497370800199,Moderate
+"income=>50K, relationship=Husband, sex=Male","marital.status=Married-civ-spouse, workclass=Private",0.12213411194797438,0.648405848159239,2.047386470159382,Weak
+"income=>50K, relationship=Husband","marital.status=Married-civ-spouse, workclass=Private",0.12213411194797438,0.648405848159239,2.047386470159382,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","relationship=Husband, race=White",0.12040877268655231,0.7585702341137124,2.0201951299773064,Strong
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","relationship=Husband, race=White, sex=Male",0.12037559308537112,0.7583612040133779,2.0198169253940614,Strong
+"income=>50K, workclass=Private, sex=Male","marital.status=Married-civ-spouse, race=White",0.11344105643850161,0.8232602937635444,1.9614420548410645,Strong
+"income=>50K, sex=Male","marital.status=Married-civ-spouse, race=White",0.17386111018945552,0.8195182984047544,1.9525266399700312,Strong
+"income=>50K, race=White, sex=Male",marital.status=Married-civ-spouse,0.17386111018945552,0.8932833276508694,1.9149773249924995,Strong
+"income=>50K, race=White, workclass=Private, sex=Male",marital.status=Married-civ-spouse,0.11344105643850161,0.8926892950391645,1.9137038667889166,Strong
+"income=>50K, sex=Male",marital.status=Married-civ-spouse,0.1890241879292611,0.890991554582421,1.9100643334205551,Strong
+"income=>50K, workclass=Private, sex=Male",marital.status=Married-civ-spouse,0.12273134476923588,0.8906814351071515,1.9093995143818505,Strong
+"relationship=Not-in-family, income=<=50K, workclass=Private",marital.status=Never-married,0.10713693221407479,0.6057024948414932,1.879854545569742,Weak
+"work_hours=Full-Time(20-40h), income=>50K",marital.status=Married-civ-spouse,0.10458210292312287,0.8721638074156061,1.8697023253217833,Strong
+"income=>50K, workclass=Private","marital.status=Married-civ-spouse, race=White",0.12651381930389197,0.7823143208863356,1.8638870606476892,Strong
+"income=>50K, workclass=Private","relationship=Husband, marital.status=Married-civ-spouse, race=White, sex=Male",0.1129433624207837,0.6983996717275338,1.8615961533736747,Moderate
+"income=>50K, workclass=Private","relationship=Husband, marital.status=Married-civ-spouse, race=White",0.1129433624207837,0.6983996717275338,1.8614315269009676,Moderate
+"income=>50K, workclass=Private","relationship=Husband, race=White, sex=Male",0.11300972162314608,0.6988100123102174,1.8612084624441183,Moderate
+"income=>50K, workclass=Private","race=White, relationship=Husband",0.11300972162314608,0.6988100123102174,1.8610440011502734,Moderate
+income=>50K,"marital.status=Married-civ-spouse, race=White",0.1943329241182521,0.7803090860644817,1.8591095292409023,Strong
+income=>50K,"relationship=Husband, marital.status=Married-civ-spouse, race=White, sex=Male",0.17319751816583165,0.6954436450839329,1.853716814290674,Moderate
+income=>50K,"race=White, relationship=Husband, sex=Male",0.17333023657055643,0.6959765520916601,1.8536618331115715,Moderate
+income=>50K,"marital.status=Married-civ-spouse, race=White, relationship=Husband",0.17319751816583165,0.6954436450839329,1.8535528846113065,Moderate
+income=>50K,"race=White, relationship=Husband",0.17333023657055643,0.6959765520916601,1.8534980386578195,Moderate
+"income=>50K, workclass=Private","marital.status=Married-civ-spouse, race=White, sex=Male",0.11344105643850161,0.701477226097661,1.8529204309690979,Moderate
+"income=>50K, race=White","relationship=Husband, sex=Male",0.17333023657055643,0.7640778119058067,1.8487910382971344,Strong
+"income=>50K, race=White","marital.status=Married-civ-spouse, relationship=Husband, sex=Male",0.17319751816583165,0.7634927599824484,1.8487111989323541,Strong
+"income=>50K, race=White",relationship=Husband,0.17333023657055643,0.7640778119058067,1.848642624470507,Strong
+"income=>50K, race=White","marital.status=Married-civ-spouse, relationship=Husband",0.17319751816583165,0.7634927599824484,1.8485626842152163,Strong
+"income=>50K, workclass=Private, race=White","marital.status=Married-civ-spouse, relationship=Husband, sex=Male",0.1129433624207837,0.762374020156775,1.846002297220619,Strong
+"income=>50K, race=White, workclass=Private","marital.status=Married-civ-spouse, relationship=Husband",0.1129433624207837,0.762374020156775,1.8458540001209065,Strong
+"income=>50K, race=White, workclass=Private","relationship=Husband, sex=Male",0.11300972162314608,0.7628219484882419,1.8457523045509894,Strong
+"race=White, income=>50K, workclass=Private",relationship=Husband,0.11300972162314608,0.7628219484882419,1.8456041346622076,Strong
+income=>50K,"marital.status=Married-civ-spouse, race=White, sex=Male",0.17386111018945552,0.6981081801225686,1.8440212480906306,Moderate
+"income=>50K, race=White",marital.status=Married-civ-spouse,0.1943329241182521,0.8566622787772414,1.8364709026294388,Strong
+"income=>50K, race=White","marital.status=Married-civ-spouse, sex=Male",0.17386111018945552,0.7664180195992394,1.8363202713014928,Strong
+"income=>50K, race=White, workclass=Private","marital.status=Married-civ-spouse, sex=Male",0.11344105643850161,0.7657334826427772,1.8346801362088134,Strong
+"race=White, income=>50K, workclass=Private",marital.status=Married-civ-spouse,0.12651381930389197,0.8539753639417694,1.8307108253674507,Strong
+income=>50K,"marital.status=Married-civ-spouse, relationship=Husband, sex=Male",0.18822787750091244,0.7557953637090328,1.8300728261289099,Strong
+income=>50K,"relationship=Husband, sex=Male",0.18836059590563722,0.75632827071676,1.830039960752443,Strong
+income=>50K,"marital.status=Married-civ-spouse, relationship=Husband",0.18822787750091244,0.7557953637090328,1.8299258087103583,Strong
+income=>50K,relationship=Husband,0.18836059590563722,0.75632827071676,1.8298930521901282,Strong
+"income=>50K, workclass=Private","marital.status=Married-civ-spouse, relationship=Husband, sex=Male",0.12213411194797438,0.7552318424292161,1.8287083232083352,Strong
+"income=>50K, workclass=Private","marital.status=Married-civ-spouse, relationship=Husband",0.12213411194797438,0.7552318424292161,1.8285614154060208,Strong
+"income=>50K, workclass=Private","relationship=Husband, sex=Male",0.12220047115033678,0.7556421830118998,1.8283798774723545,Strong
+"income=>50K, workclass=Private",relationship=Husband,0.12220047115033678,0.7556421830118998,1.8282331021751341,Strong
+income=>50K,marital.status=Married-civ-spouse,0.21224990875609676,0.8522515321076473,1.8270153585740365,Strong
+"income=>50K, workclass=Private",marital.status=Married-civ-spouse,0.13752944689604832,0.8504308576118178,1.8231122851954318,Strong
+income=>50K,"marital.status=Married-civ-spouse, sex=Male",0.1890241879292611,0.7589928057553957,1.8185296265730084,Strong
+"income=>50K, workclass=Private","marital.status=Married-civ-spouse, sex=Male",0.12273134476923588,0.7589249076733688,1.818366944301428,Strong
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, workclass=Private","work_hours=Full-Time(20-40h), sex=Male",0.10083280798964797,0.6439923712650986,1.6562237458451066,Weak
+"relationship=Husband, income=<=50K, workclass=Private","work_hours=Full-Time(20-40h), sex=Male",0.10086598759082915,0.6436586915096336,1.6553655860917182,Weak
+"age_group=Youth(<=25), marital.status=Never-married","race=White, income=<=50K, workclass=Private",0.12120508311490095,0.7655071248952221,1.5746395875796546,Strong
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband","work_hours=Full-Time(20-40h), sex=Male",0.1374962672948671,0.6116605166051661,1.573072472904096,Weak
+"income=<=50K, relationship=Husband","work_hours=Full-Time(20-40h), sex=Male",0.13752944689604832,0.6113569321533924,1.572291712447401,Weak
+age_group=Youth(<=25),"race=White, income=<=50K, workclass=Private",0.14200869305550948,0.7565847622414709,1.5562863874689934,Strong
+"relationship=Husband, income=>50K, workclass=Private","race=White, sex=Male",0.11300972162314608,0.9247895737170784,1.5462239521945538,Strong
+"relationship=Husband, marital.status=Married-civ-spouse, income=>50K, workclass=Private","race=White, sex=Male",0.1129433624207837,0.9247487095897854,1.5461556284437226,Strong
+"age_group=Youth(<=25), race=White, marital.status=Never-married","income=<=50K, workclass=Private",0.12120508311490095,0.8888077858880779,1.5404127578424829,Strong
+"income=>50K, relationship=Husband","race=White, sex=Male",0.17333023657055643,0.9202043332746169,1.5385575502365294,Strong
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband","race=White, sex=Male",0.17319751816583165,0.9201480698043364,1.5384634791874456,Strong
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h)","income=<=50K, workclass=Private",0.10829821825541656,0.8864747419880499,1.5363693070027507,Strong
+"age_group=Youth(<=25), marital.status=Never-married","income=<=50K, workclass=Private",0.14001791698463784,0.884325230511316,1.5326439403324066,Strong
+"age_group=Youth(<=25), race=White","income=<=50K, workclass=Private",0.14200869305550948,0.876689881196231,1.5194109447598163,Strong
+age_group=Youth(<=25),"income=<=50K, workclass=Private",0.1637745114303726,0.8725472865476401,1.5122313208314735,Strong
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","workclass=Private, sex=Male",0.10086598759082915,0.733236854799807,1.510424821735451,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband, work_hours=Full-Time(20-40h)","workclass=Private, sex=Male",0.10083280798964797,0.7331724969843184,1.510292248418452,Moderate
+"income=<=50K, relationship=Husband","race=White, sex=Male",0.20213013039583264,0.8985250737463127,1.5023103959636148,Strong
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband","race=White, sex=Male",0.20196423238992667,0.898450184501845,1.5021851831077946,Strong
+"relationship=Husband, income=<=50K, workclass=Private","race=White, sex=Male",0.13988519857991308,0.89265297480415,1.492492400289708,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, workclass=Private","race=White, sex=Male",0.1397524801751883,0.8925619834710744,1.492340265163359,Moderate
+"relationship=Own-child, marital.status=Never-married","income=<=50K, workclass=Private",0.11131756196290521,0.8547770700636943,1.4814333590942887,Moderate
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband",sex=Male,0.18822787750091244,1.0,1.479868408131199,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=>50K, workclass=Private",sex=Male,0.12213411194797438,1.0,1.479868408131199,Moderate
+"income=>50K, relationship=Husband",sex=Male,0.18836059590563722,1.0,1.479868408131199,Moderate
+"race=White, income=>50K, relationship=Husband",sex=Male,0.17333023657055643,1.0,1.479868408131199,Moderate
+"relationship=Husband, race=White, workclass=Private, income=>50K",sex=Male,0.11300972162314608,1.0,1.479868408131199,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=>50K, race=White",sex=Male,0.17319751816583165,1.0,1.479868408131199,Moderate
+"relationship=Husband, income=>50K, workclass=Private",sex=Male,0.12220047115033678,1.0,1.479868408131199,Moderate
+"workclass=Private, race=White, relationship=Husband, marital.status=Married-civ-spouse, income=>50K",sex=Male,0.1129433624207837,1.0,1.479868408131199,Moderate
+"income=<=50K, relationship=Husband",sex=Male,0.22492451640731279,0.9998525073746313,1.4796501384544836,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband",sex=Male,0.22475861840140682,0.9998523985239853,1.4796499773698515,Moderate
+"race=White, income=<=50K, relationship=Husband",sex=Male,0.20213013039583264,0.9998358772361726,1.4796255280379558,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, race=White",sex=Male,0.20196423238992667,0.9998357424441523,1.4796253285635033,Moderate
+"relationship=Husband, income=<=50K, workclass=Private",sex=Male,0.15667407677759712,0.9997882701672665,1.4795550758406777,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, workclass=Private",sex=Male,0.15654135837287236,0.9997880906971817,1.4795548102485692,Moderate
+"relationship=Husband, race=White, income=<=50K, workclass=Private",sex=Male,0.13988519857991308,0.9997628645956842,1.4795174789379026,Moderate
+"workclass=Private, race=White, relationship=Husband, marital.status=Married-civ-spouse, income=<=50K",sex=Male,0.1397524801751883,0.9997626394493236,1.4795171457509164,Moderate
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband",sex=Male,0.13752944689604832,0.9997588036661843,1.479511469296628,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband, work_hours=Full-Time(20-40h)",sex=Male,0.1374962672948671,0.9997587454764776,1.4795113831835194,Moderate
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, race=White",sex=Male,0.12040877268655231,0.9997245179063362,1.4794607308837802,Moderate
+"race=White, relationship=Husband, marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), income=<=50K",sex=Male,0.12037559308537112,0.99972444199504,1.479460618545051,Moderate
+"relationship=Husband, work_hours=Full-Time(20-40h), income=<=50K, workclass=Private",sex=Male,0.10086598759082915,0.9996711608023676,1.4793817693912676,Moderate
+"workclass=Private, relationship=Husband, marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), income=<=50K",sex=Male,0.10083280798964797,0.9996710526315791,1.479381609312735,Moderate
+relationship=Own-child,"race=White, income=<=50K, workclass=Private",0.10577656856564584,0.7144778126400717,1.4696728634424736,Moderate
+"relationship=Own-child, race=White","income=<=50K, workclass=Private",0.10577656856564584,0.8474215842636895,1.4686854012721873,Moderate
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband","race=White, sex=Male",0.12040877268655231,0.8753014954172698,1.4634811810929265,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband, work_hours=Full-Time(20-40h)","race=White, sex=Male",0.12037559308537112,0.8752714113389626,1.4634308813017305,Moderate
+relationship=Own-child,"income=<=50K, workclass=Private",0.12495437804837586,0.8440161362617661,1.4627833427713264,Moderate
+"income=<=50K, relationship=Husband","race=White, workclass=Private, sex=Male",0.13988519857991308,0.6218289085545723,1.4513514655716142,Weak
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband","workclass=Private, race=White, sex=Male",0.1397524801751883,0.6216974169741698,1.4510445636323475,Weak
+"income=<=50K, relationship=Husband","workclass=Private, sex=Male",0.15667407677759712,0.6964601769911504,1.4346670271571513,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband","workclass=Private, sex=Male",0.15654135837287236,0.6963837638376384,1.4345096205524288,Moderate
+"work_hours=Full-Time(20-40h), race=White, marital.status=Never-married","income=<=50K, workclass=Private",0.13852483493148413,0.8272240935209035,1.43368067594172,Moderate
+"relationship=Husband, income=<=50K, race=White","workclass=Private, sex=Male",0.13988519857991308,0.6919415722960774,1.425358967085741,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, race=White","workclass=Private, sex=Male",0.1397524801751883,0.6918528252299605,1.425176153346031,Moderate
+"work_hours=Full-Time(20-40h), marital.status=Never-married","income=<=50K, workclass=Private",0.17117356249377882,0.8187589271544199,1.4190095057795895,Moderate
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband","workclass=Private, race=White, sex=Male",0.1129433624207837,0.6000352547153182,1.4004849796224714,Weak
+"sex=Female, marital.status=Never-married","income=<=50K, workclass=Private",0.11486777928929294,0.8041811846689896,1.393744492509412,Moderate
+"race=White, marital.status=Never-married","income=<=50K, workclass=Private",0.2120176515478284,0.7964601769911503,1.3803630405023737,Moderate
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private","race=White, sex=Male",0.11344105643850161,0.8248492159227985,1.3791262908408533,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, workclass=Private, work_hours=Full-Time(20-40h)","income=<=50K, sex=Male",0.10083280798964797,0.6373741610738256,1.374879748110795,Weak
+"relationship=Husband, work_hours=Full-Time(20-40h), workclass=Private","income=<=50K, sex=Male",0.10086598759082915,0.6373165618448637,1.3747555008189485,Weak
+marital.status=Never-married,"income=<=50K, workclass=Private",0.25518431268456154,0.791988466687262,1.3726130188319372,Moderate
+"marital.status=Married-civ-spouse, income=>50K","race=White, sex=Male",0.17386111018945552,0.8191339690479912,1.3695705477164877,Moderate
+"work_hours=Full-Time(20-40h), marital.status=Never-married","race=White, income=<=50K, workclass=Private",0.13852483493148413,0.662593239168386,1.3629468765558277,Moderate
+"marital.status=Never-married, sex=Male","race=White, income=<=50K, workclass=Private",0.11874979262749262,0.6620421753607103,1.3618133444715022,Moderate
+"age_group=Youth(<=25), workclass=Private, marital.status=Never-married","income=<=50K, race=White",0.12120508311490095,0.8617598490209954,1.3616031501779178,Moderate
+"race=White, marital.status=Never-married, sex=Male","income=<=50K, workclass=Private",0.11874979262749262,0.7822950819672132,1.3558131958257527,Moderate
+"marital.status=Never-married, sex=Male","income=<=50K, workclass=Private",0.1403165333952686,0.7822789493155753,1.3557852359644693,Moderate
+marital.status=Never-married,"race=White, income=<=50K, workclass=Private",0.2120176515478284,0.6580166821130677,1.3535329499184923,Moderate
+"age_group=Youth(<=25), marital.status=Never-married","income=<=50K, race=White",0.13553867082517668,0.856035205364627,1.3525580631446654,Moderate
+"age_group=Youth(<=25), workclass=Private","income=<=50K, race=White",0.14200869305550948,0.8524198366859191,1.346845685865107,Moderate
+"marital.status=Married-civ-spouse, income=<=50K","race=White, sex=Male",0.20471813928796576,0.8052727747324459,1.3463949937679565,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, race=White",sex=Male,0.20471813928796576,0.9082879434712203,1.3441466330295153,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, income=>50K, race=White","workclass=Private, sex=Male",0.1129433624207837,0.6521072796934866,1.343302665756407,Moderate
+"relationship=Husband, income=>50K, race=White","workclass=Private, sex=Male",0.11300972162314608,0.6519908116385911,1.3430627484092335,Moderate
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband","workclass=Private, sex=Male",0.12213411194797438,0.6488630354309889,1.3366197132700823,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","workclass=Private, sex=Male",0.10298948206642557,0.6488294314381271,1.3365504910200063,Weak
+age_group=Youth(<=25),"income=<=50K, race=White",0.15876439165201234,0.8458546933003359,1.3364725872282477,Moderate
+"income=>50K, relationship=Husband","workclass=Private, sex=Male",0.12220047115033678,0.6487581469085785,1.336403649079191,Weak
+"marital.status=Married-civ-spouse, race=White, income=<=50K, workclass=Private",sex=Male,0.1418427950496035,0.9015183466891606,1.3341285206159585,Moderate
+"income=>50K, work_hours=Overtime(40-60h)",sex=Male,0.10000331796011812,0.9002389486260454,1.33223517984093,Moderate
+"marital.status=Married-civ-spouse, income=<=50K",sex=Male,0.22834201532897574,0.8981989036805013,1.3292161817748516,Moderate
+"income=>50K, marital.status=Married-civ-spouse, race=White, workclass=Private",sex=Male,0.11344105643850161,0.8966692892735378,1.326952553737364,Moderate
+"relationship=Own-child, marital.status=Never-married","income=<=50K, race=White",0.10932678589203358,0.8394904458598726,1.3264169094506266,Moderate
+"age_group=Youth(<=25), race=White, workclass=Private, marital.status=Never-married",income=<=50K,0.12120508311490095,0.9956391387298992,1.3258325454946507,Moderate
+"age_group=Youth(<=25), workclass=Private, marital.status=Never-married",income=<=50K,0.14001791698463784,0.9955178108044349,1.3256709804195141,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h)","income=<=50K, race=White",0.10242542884634527,0.8384030418250951,1.3246987825722956,Moderate
+"marital.status=Married-civ-spouse, income=>50K, race=White",sex=Male,0.17386111018945552,0.8946559672187127,1.3239731020330345,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private","race=White, sex=Male",0.1418427950496035,0.7916666666666667,1.3236459373497542,Moderate
+"age_group=Youth(<=25), race=White, marital.status=Never-married",income=<=50K,0.13553867082517668,0.9939172749391728,1.3235396434141178,Moderate
+"age_group=Youth(<=25), marital.status=Never-married",income=<=50K,0.1573044892000398,0.9935037720033528,1.322989006513014,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h), marital.status=Never-married",income=<=50K,0.10053419157901722,0.9934426229508195,1.322907578010637,Moderate
+"relationship=Own-child, workclass=Private, marital.status=Never-married",income=<=50K,0.11131756196290521,0.9928973068955314,1.3221814135344152,Moderate
+"relationship=Own-child, workclass=Private","income=<=50K, race=White",0.10577656856564584,0.8363064008394543,1.321386034857159,Moderate
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private",sex=Male,0.12273134476923588,0.892400482509047,1.3206352814661773,Moderate
+"relationship=Own-child, marital.status=Never-married",income=<=50K,0.12913500779720627,0.991592356687898,1.320443690108097,Moderate
+"relationship=Own-child, race=White, marital.status=Never-married",income=<=50K,0.10932678589203358,0.9912755716004814,1.3200218465279419,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, race=White, work_hours=Full-Time(20-40h)",sex=Male,0.12230000995388035,0.8918461166223082,1.319814892903847,Moderate
+"marital.status=Married-civ-spouse, income=>50K",sex=Male,0.1890241879292611,0.8905737064248866,1.3179318932504989,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private",sex=Male,0.15932844487209263,0.8892592592592593,1.3159866844159294,Moderate
+"relationship=Own-child, workclass=Private",income=<=50K,0.12495437804837586,0.9879328436516264,1.3155705374813929,Moderate
+"relationship=Own-child, race=White, workclass=Private",income=<=50K,0.10577656856564584,0.9873025704552493,1.3147312407082914,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h), workclass=Private",income=<=50K,0.10829821825541656,0.9869972785001511,1.3143247018387334,Moderate
+"sex=Female, workclass=Private","work_hours=Full-Time(20-40h), income=<=50K",0.16510169547762035,0.6519061967771518,1.3143220860704112,Moderate
+"income=>50K, workclass=Private","race=White, sex=Male",0.12707787252397226,0.7858022158391464,1.3138407291232683,Moderate
+"marital.status=Married-civ-spouse, relationship=Husband, work_hours=Full-Time(20-40h)","income=<=50K, sex=Male",0.1374962672948671,0.6086062564253194,1.3128245034642643,Weak
+"work_hours=Full-Time(20-40h), relationship=Husband","income=<=50K, sex=Male",0.13752944689604832,0.6085743649977977,1.3127557104686962,Weak
+relationship=Own-child,income=<=50K,0.14592388599489034,0.9856566562079785,1.3125394760505573,Moderate
+relationship=Own-child,"income=<=50K, race=White",0.12293042237632304,0.8303451367099955,1.3119670812740527,Moderate
+"relationship=Own-child, race=White",income=<=50K,0.12293042237632304,0.9848484848484849,1.3114632830313473,Moderate
+"age_group=Youth(<=25), workclass=Private","work_hours=Full-Time(20-40h), income=<=50K",0.10829821825541656,0.6500697072296354,1.3106195000464231,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h), race=White",income=<=50K,0.10242542884634527,0.9840612049729041,1.3104149099402798,Moderate
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h)",income=<=50K,0.12020969507946515,0.9839760999456817,1.3103015807123624,Moderate
+"age_group=Youth(<=25), workclass=Private",income=<=50K,0.1637745114303726,0.9830711013742282,1.3090964487393568,Moderate
+"age_group=Youth(<=25), race=White, workclass=Private",income=<=50K,0.14200869305550948,0.9830041341295361,1.3090072725016608,Moderate
+income=>50K,"race=White, sex=Male",0.19463154052888285,0.7815081268318679,1.306661124741244,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)",sex=Male,0.14011745578818144,0.8827341137123746,1.3063303276626368,Moderate
+age_group=Youth(<=25),income=<=50K,0.18401406815090082,0.9803782923811208,1.3055105975378696,Moderate
+"age_group=Youth(<=25), race=White",income=<=50K,0.15876439165201234,0.9801310938140105,1.3051814181266497,Moderate
+"relationship=Husband, marital.status=Married-civ-spouse, race=White, work_hours=Full-Time(20-40h)","income=<=50K, sex=Male",0.12037559308537112,0.6043644844244545,1.3036745774455076,Weak
+"relationship=Husband, work_hours=Full-Time(20-40h), race=White","income=<=50K, sex=Male",0.12040877268655231,0.6043297252289759,1.303599598387926,Weak
+"workclass=Private, marital.status=Never-married","work_hours=Full-Time(20-40h), income=<=50K",0.17117356249377882,0.6440699126092385,1.2985231852384667,Weak
+"age_group=Youth(<=25), sex=Male",income=<=50K,0.10405122930422377,0.9751243781094527,1.2985142770220826,Moderate
+"work_hours=Full-Time(20-40h), workclass=Private, marital.status=Never-married",income=<=50K,0.17117356249377882,0.9746835443037974,1.297927245251277,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, race=White","workclass=Private, sex=Male",0.1418427950496035,0.6293243044310319,1.2963710758831843,Weak
+"work_hours=Full-Time(20-40h), race=White, workclass=Private, marital.status=Never-married",income=<=50K,0.13852483493148413,0.9729666744348637,1.2956409932749682,Moderate
+age_group=Youth(<=25),"work_hours=Full-Time(20-40h), income=<=50K",0.12020969507946515,0.6404454657945908,1.2912158601634338,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, work_hours=Full-Time(20-40h)",sex=Male,0.10298948206642557,0.8724002248454188,1.29103753199529,Moderate
+"marital.status=Married-civ-spouse, income=<=50K","workclass=Private, sex=Male",0.15932844487209263,0.626729313495171,1.2910255470870726,Weak
+"work_hours=Full-Time(20-40h), marital.status=Never-married",income=<=50K,0.20262782441355054,0.9692112363116965,1.2906401029999655,Moderate
+"sex=Female, workclass=Private, marital.status=Never-married",income=<=50K,0.11486777928929294,0.9689336691855583,1.2902704836116972,Moderate
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","race=White, sex=Male",0.12230000995388035,0.7704849498327758,1.2882306614340413,Moderate
+"work_hours=Full-Time(20-40h), race=White, marital.status=Never-married",income=<=50K,0.16191645376422575,0.9669110362591639,1.2875770654272496,Moderate
+"relationship=Not-in-family, race=White, work_hours=Full-Time(20-40h)","income=<=50K, workclass=Private",0.1011977836026411,0.7424537487828627,1.2867632854839965,Moderate
+"relationship=Not-in-family, work_hours=Full-Time(20-40h)","race=White, income=<=50K, workclass=Private",0.1011977836026411,0.6253844576583966,1.2864088294680873,Weak
+"work_hours=Full-Time(20-40h), marital.status=Never-married, sex=Male",income=<=50K,0.10863001426722851,0.9635079458505004,1.2830453753363773,Moderate
+"sex=Female, marital.status=Never-married",income=<=50K,0.13742990809250472,0.962137049941928,1.2812198360005198,Moderate
+"age_group=Youth(<=25), marital.status=Never-married","work_hours=Full-Time(20-40h), income=<=50K",0.10053419157901722,0.634953897736798,1.2801441918448964,Weak
+"workclass=Private, marital.status=Never-married",income=<=50K,0.25518431268456154,0.9601747815230963,1.2786068015872663,Moderate
+occupation=Other-service,income=<=50K,0.10209363283453333,0.9588656902461827,1.2768635637489374,Moderate
+"relationship=Not-in-family, work_hours=Full-Time(20-40h)","income=<=50K, workclass=Private",0.11921430704402933,0.736723395530039,1.2768318814191975,Moderate
+"sex=Female, race=White, marital.status=Never-married",income=<=50K,0.10965858190384552,0.9585266821345707,1.2764121271088158,Moderate
+"age_group=Youth(<=25), race=White","work_hours=Full-Time(20-40h), income=<=50K",0.10242542884634527,0.6323228185170012,1.274839616515078,Weak
+"race=White, workclass=Private, marital.status=Never-married",income=<=50K,0.2120176515478284,0.957303370786517,1.2747831172241786,Moderate
+"workclass=Private, marital.status=Never-married, sex=Male","income=<=50K, race=White",0.11874979262749262,0.8066260987153482,1.2744903795115008,Moderate
+sex=Female,"work_hours=Full-Time(20-40h), income=<=50K",0.20465178008560336,0.6311265732119103,1.2724278406604967,Weak
+"sex=Female, race=White, workclass=Private","work_hours=Full-Time(20-40h), income=<=50K",0.12983177942201135,0.630722114764668,1.2716124032973661,Weak
+"income=>50K, race=White",sex=Male,0.19463154052888285,0.8579786456047974,1.2696954924817336,Moderate
+"race=White, income=>50K, workclass=Private",sex=Male,0.12707787252397226,0.8577827547592386,1.2694055998079492,Moderate
+"workclass=Private, marital.status=Never-married, sex=Male",income=<=50K,0.1403165333952686,0.953121478476448,1.2692143436487282,Moderate
+marital.status=Never-married,"work_hours=Full-Time(20-40h), income=<=50K",0.20262782441355054,0.6288744722479662,1.267887331532641,Weak
+marital.status=Never-married,income=<=50K,0.3066126945154119,0.9516012769024818,1.2671899829701718,Moderate
+"race=White, workclass=Private, marital.status=Never-married, sex=Male",income=<=50K,0.11874979262749262,0.9503451938396176,1.265517332970982,Moderate
+"relationship=Not-in-family, workclass=Private, work_hours=Full-Time(20-40h)","income=<=50K, race=White",0.1011977836026411,0.8007351010763981,1.2651824488252457,Moderate
+"sex=Female, work_hours=Full-Time(20-40h), race=White","income=<=50K, workclass=Private",0.12983177942201135,0.7299011378474165,1.2650080732365316,Moderate
+"race=White, marital.status=Never-married",income=<=50K,0.25246358538770364,0.9483983547301508,1.2629248448377155,Moderate
+"relationship=Not-in-family, marital.status=Never-married","income=<=50K, workclass=Private",0.10713693221407479,0.7277439711516791,1.2612694391340113,Moderate
+"race=White, workclass=Private, marital.status=Never-married","work_hours=Full-Time(20-40h), income=<=50K",0.13852483493148413,0.6254681647940076,1.261019801908261,Weak
+"income=>50K, workclass=Private",sex=Male,0.13779488370549786,0.8520722199425522,1.2609547597392017,Moderate
+income=>50K,sex=Male,0.21215036995255318,0.8518518518518519,1.260628643963614,Moderate
+"workclass=Private, marital.status=Never-married","income=<=50K, race=White",0.2120176515478284,0.7977528089887641,1.2604703491539901,Moderate
+"sex=Female, work_hours=Full-Time(20-40h)","income=<=50K, workclass=Private",0.16510169547762035,0.7270601987142021,1.260084377748553,Moderate
+"marital.status=Never-married, sex=Male","income=<=50K, race=White",0.14280500348385813,0.7961524232334444,1.2579416977107616,Moderate
+"relationship=Not-in-family, workclass=Private, work_hours=Full-Time(20-40h)",income=<=50K,0.11921430704402933,0.9432922026778683,1.2561252903507387,Moderate
+"marital.status=Never-married, sex=Male",income=<=50K,0.16918278642290718,0.943211246762856,1.256017486245116,Moderate
+"relationship=Not-in-family, race=White, workclass=Private, work_hours=Full-Time(20-40h)",income=<=50K,0.1011977836026411,0.9416486569928991,1.2539366797644584,Moderate
+"race=White, marital.status=Never-married, sex=Male",income=<=50K,0.14280500348385813,0.9407650273224045,1.2527600034670592,Moderate
+"work_hours=Full-Time(20-40h), workclass=Private, marital.status=Never-married","income=<=50K, race=White",0.13852483493148413,0.7887776308331759,1.2462893324079207,Moderate
+"relationship=Not-in-family, work_hours=Full-Time(20-40h)",income=<=50K,0.15116626298151897,0.9341808488825097,1.2439922504515513,Moderate
+"education=HS-grad, workclass=Private","work_hours=Full-Time(20-40h), income=<=50K",0.1569395135870467,0.6165276329509907,1.242994603619634,Weak
+"relationship=Not-in-family, race=White, work_hours=Full-Time(20-40h)",income=<=50K,0.1269119745180663,0.9311100292112949,1.239903025246287,Moderate
+"relationship=Not-in-family, work_hours=Full-Time(20-40h)","income=<=50K, race=White",0.1269119745180663,0.7842936231289727,1.2392044826990356,Moderate
+"relationship=Not-in-family, workclass=Private","income=<=50K, race=White",0.1531570390523906,0.7841005605571599,1.2388994387749537,Moderate
+marital.status=Never-married,"income=<=50K, race=White",0.25246358538770364,0.7835444341468438,1.238020744469291,Moderate
+"relationship=Not-in-family, marital.status=Never-married","income=<=50K, race=White",0.1151663956999237,0.7822853279242732,1.2360313236335343,Moderate
+"relationship=Not-in-family, workclass=Private","work_hours=Full-Time(20-40h), income=<=50K",0.11921430704402933,0.6103278410056056,1.2304950699088866,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h)","income=<=50K, workclass=Private",0.1569395135870467,0.7090391245690302,1.228851648958367,Moderate
+"sex=Female, relationship=Not-in-family",income=<=50K,0.10899498988022165,0.9227528089887641,1.228774219507461,Moderate
+"race=White, marital.status=Never-married","work_hours=Full-Time(20-40h), income=<=50K",0.16191645376422575,0.6082512775769662,1.226308465776452,Weak
+"relationship=Not-in-family, workclass=Private, marital.status=Never-married",income=<=50K,0.10713693221407479,0.9207299686341602,1.2260805251033868,Moderate
+sex=Female,"income=<=50K, workclass=Private",0.22933740336441155,0.7072546812647089,1.225758990145892,Moderate
+"sex=Female, race=White","income=<=50K, workclass=Private",0.1847771989780683,0.7061881815876238,1.2239106155761583,Moderate
+"work_hours=Full-Time(20-40h), marital.status=Never-married","income=<=50K, race=White",0.16191645376422575,0.7744802412315505,1.223699082069604,Moderate
+"sex=Female, race=White","work_hours=Full-Time(20-40h), income=<=50K",0.15873121205083116,0.6066446867867107,1.2230693835751336,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35)","income=<=50K, workclass=Private",0.117787584193238,0.7056251242297753,1.2229347682093845,Moderate
+"sex=Female, work_hours=Full-Time(20-40h), workclass=Private",income=<=50K,0.16510169547762035,0.918081180811808,1.2225532942379305,Moderate
+"marital.status=Never-married, sex=Male","work_hours=Full-Time(20-40h), income=<=50K",0.10863001426722851,0.605623381428043,1.2210103079041934,Weak
+"age_group=Youth(<=25), work_hours=Full-Time(20-40h), income=<=50K",workclass=Private,0.10829821825541656,0.9009108473640629,1.2195720458455575,Moderate
+"education=HS-grad, work_hours=Full-Time(20-40h), race=White","income=<=50K, workclass=Private",0.12870367298185076,0.7022085445329471,1.217013417117797,Moderate
+"age_group=Youth(<=25), income=<=50K","race=White, workclass=Private",0.14200869305550948,0.7717273710782546,1.2166705673969511,Moderate
+"age_group=Youth(<=25), income=<=50K, marital.status=Never-married","race=White, workclass=Private",0.12120508311490095,0.7705125500949167,1.2147553354245275,Moderate
+relationship=Not-in-family,"income=<=50K, race=White",0.19658913699857328,0.7680840031112264,1.213592858179253,Moderate
+"sex=Female, marital.status=Never-married","income=<=50K, race=White",0.10965858190384552,0.7677119628339141,1.213005024789061,Moderate
+"sex=Female, work_hours=Full-Time(20-40h), race=White, workclass=Private",income=<=50K,0.12983177942201135,0.9097884212973728,1.211510326933306,Moderate
+"age_group=Youth(<=25), income=<=50K, race=White",workclass=Private,0.14200869305550948,0.8944618599791014,1.2108419869704519,Moderate
+"age_group=Youth(<=25), income=<=50K, race=White, marital.status=Never-married",workclass=Private,0.12120508311490095,0.8942472460220319,1.210551461905229,Moderate
+"relationship=Not-in-family, marital.status=Never-married",income=<=50K,0.13371379276021103,0.9082713545188191,1.2094901406725882,Moderate
+marital.status=Divorced,"income=<=50K, race=White",0.10673877699990046,0.7637701804368471,1.2067769052784343,Moderate
+"relationship=Not-in-family, race=White, marital.status=Never-married",income=<=50K,0.1151663956999237,0.9060297572435396,1.2065051408811487,Moderate
+"relationship=Not-in-family, workclass=Private",income=<=50K,0.17688045389694415,0.9055546118566333,1.2058724184485958,Moderate
+"sex=Female, workclass=Private",income=<=50K,0.22933740336441155,0.9055417267129569,1.2058552600804933,Moderate
+"age_group=Youth(<=25), income=<=50K, marital.status=Never-married",workclass=Private,0.14001791698463784,0.890107572242143,1.2049475440085315,Moderate
+"age_group=Youth(<=25), income=<=50K",workclass=Private,0.1637745114303726,0.8900108186080058,1.2048165676440301,Moderate
+"relationship=Not-in-family, race=White, workclass=Private",income=<=50K,0.1531570390523906,0.9017386208243797,1.2007908935194618,Moderate
+"relationship=Not-in-family, race=White","income=<=50K, workclass=Private",0.1531570390523906,0.6925731432858214,1.2003140865722468,Moderate
+"sex=Female, work_hours=Full-Time(20-40h)",income=<=50K,0.20465178008560336,0.9012273524254821,1.2001100682521806,Moderate
+relationship=Not-in-family,"income=<=50K, workclass=Private",0.17688045389694415,0.6910811511537464,1.1977282814619183,Weak
+"sex=Female, race=White, workclass=Private",income=<=50K,0.1847771989780683,0.8976466795615733,1.1953419023243166,Weak
+relationship=Not-in-family,income=<=50K,0.2286406317396065,0.8933108633653098,1.1895681576002772,Weak
+marital.status=Divorced,income=<=50K,0.1247553004412887,0.8926875593542261,1.188738141270579,Weak
+"sex=Female, work_hours=Full-Time(20-40h), race=White",income=<=50K,0.15873121205083116,0.8923708263383697,1.188316367030978,Weak
+"marital.status=Divorced, race=White",income=<=50K,0.10673877699990046,0.8896570796460177,1.1847026343591802,Weak
+"relationship=Not-in-family, race=White",income=<=50K,0.19658913699857328,0.8889722430607653,1.1837906788144923,Weak
+sex=Female,income=<=50K,0.2873685258303195,0.8862171288243119,1.180121859481109,Weak
+"relationship=Not-in-family, sex=Male","income=<=50K, race=White",0.1027904044593384,0.7457871930669235,1.1783633138581393,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), workclass=Private",income=<=50K,0.1569395135870467,0.8822980787166573,1.1749030970017822,Weak
+"education=HS-grad, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.1569395135870467,0.7208168241389821,1.170322591322781,Weak
+"sex=Female, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.16510169547762035,0.7199074074074074,1.1688460567716348,Weak
+"sex=Female, race=White",income=<=50K,0.22943694216795515,0.8768704032462593,1.1676753891856584,Weak
+"work_hours=Overtime(40-60h), income=<=50K","race=White, sex=Male",0.11098576595109327,0.6980383973288815,1.167101922617062,Weak
+"relationship=Own-child, income=<=50K, marital.status=Never-married",workclass=Private,0.11131756196290521,0.8620246659815006,1.1669314322680762,Weak
+"relationship=Own-child, income=<=50K, race=White",workclass=Private,0.10577656856564584,0.8604588394062078,1.1648117571354517,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35), workclass=Private",income=<=50K,0.117787584193238,0.8726647000983284,1.1620749081546202,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), race=White, workclass=Private",income=<=50K,0.12870367298185076,0.8709025594970813,1.1597283718765754,Weak
+"relationship=Own-child, income=<=50K",workclass=Private,0.12495437804837586,0.8562983174170078,1.1591796168088033,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, race=White, marital.status=Never-married",workclass=Private,0.13852483493148413,0.8555327868852459,1.158143310453397,Weak
+education=HS-grad,"income=<=50K, workclass=Private",0.21772454295099372,0.6672767947935733,1.1564724162325188,Weak
+"sex=Female, income=<=50K",work_hours=Full-Time(20-40h),0.20465178008560336,0.7121579494284724,1.1562639895396614,Weak
+"relationship=Not-in-family, sex=Male",income=<=50K,0.11964564185938485,0.8680789600385171,1.1559683549065907,Weak
+occupation=Adm-clerical,income=<=50K,0.10687149540462523,0.8660930357623017,1.1533238194158975,Weak
+"sex=Female, workclass=Private","income=<=50K, race=White",0.1847771989780683,0.7295951788287699,1.1527795069316014,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h)",income=<=50K,0.19124722120840107,0.8640383750562134,1.150587751770389,Weak
+"relationship=Not-in-family, race=White, sex=Male",income=<=50K,0.1027904044593384,0.8624721603563476,1.1485021181893675,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35)",income=<=50K,0.14389993032283752,0.8620552574040945,1.147946953691601,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, marital.status=Never-married",workclass=Private,0.17117356249377882,0.8447682986736532,1.1435713148457256,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), workclass=Private","income=<=50K, race=White",0.12870367298185076,0.723559037493005,1.1432422453998257,Weak
+"relationship=Own-child, income=<=50K","race=White, workclass=Private",0.10577656856564584,0.72487494315598,1.1428051426362964,Weak
+"education=HS-grad, race=White, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.12870367298185076,0.7033544877606528,1.1419706354909398,Weak
+"sex=Female, race=White, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.12983177942201135,0.7026396121386245,1.1408099590715943,Weak
+"sex=Female, work_hours=Full-Time(20-40h), workclass=Private","income=<=50K, race=White",0.12983177942201135,0.7219557195571955,1.1407089610345644,Weak
+"education=HS-grad, workclass=Private",income=<=50K,0.21772454295099372,0.8553180396246091,1.1389754074248262,Weak
+"education=HS-grad, income=<=50K",work_hours=Full-Time(20-40h),0.19124722120840107,0.7013871988318325,1.1387765331892798,Weak
+"education=HS-grad, race=White","income=<=50K, workclass=Private",0.1829855005142838,0.6569386539606908,1.1385551519103658,Weak
+"income=<=50K, race=White, marital.status=Never-married",workclass=Private,0.2120176515478284,0.8397949796293862,1.1368388829972185,Weak
+"work_hours=Overtime(40-60h), income=<=50K, race=White",sex=Male,0.11098576595109327,0.7680826636050517,1.1366612687023792,Weak
+"education=HS-grad, workclass=Private","income=<=50K, race=White",0.1829855005142838,0.7188477580813347,1.135798300435824,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), race=White",income=<=50K,0.15607684395633564,0.8515568428674873,1.1339668487245702,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35), race=White",income=<=50K,0.11486777928929294,0.8504053058216655,1.132433416346007,Weak
+"sex=Female, income=<=50K, marital.status=Never-married",workclass=Private,0.11486777928929294,0.8358281023660068,1.1314688814772313,Weak
+"income=<=50K, marital.status=Never-married",workclass=Private,0.25518431268456154,0.8322692349312846,1.1266512069526584,Weak
+"income=<=50K, race=White, marital.status=Never-married, sex=Male",workclass=Private,0.11874979262749262,0.8315520446096654,1.12568033922434,Weak
+"sex=Female, income=<=50K, race=White",work_hours=Full-Time(20-40h),0.15873121205083116,0.6918293564714388,1.123258362047767,Weak
+"income=<=50K, marital.status=Never-married, sex=Male",workclass=Private,0.1403165333952686,0.8293783094724456,1.1227377321770589,Weak
+"education=HS-grad, race=White, workclass=Private",income=<=50K,0.1829855005142838,0.8423705513975867,1.1217340188473408,Weak
+"work_hours=Overtime(40-60h), income=<=50K",sex=Male,0.12020969507946515,0.7560517529215359,1.118857104060796,Weak
+sex=Female,"income=<=50K, race=White",0.22943694216795515,0.7075616494423412,1.1179659529511257,Weak
+age_group=Young-Adult(26-35),"income=<=50K, workclass=Private",0.17250074654102657,0.6444775009297136,1.1169584474134926,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), income=<=50K, race=White",workclass=Private,0.12870367298185076,0.8246173469387755,1.1162927694658533,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h)","income=<=50K, race=White",0.15607684395633564,0.7051416579223504,1.1141423029159485,Weak
+education=HS-grad,income=<=50K,0.27266996250705067,0.8356721578198089,1.1128141724265992,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), income=<=50K",workclass=Private,0.1569395135870467,0.8206106870229009,1.1108689137703562,Weak
+"work_hours=Full-Time(20-40h), workclass=Private",income=<=50K,0.3922824247652543,0.8338387756541364,1.1103727680572624,Weak
+education=HS-grad,"income=<=50K, race=White",0.2292046849596868,0.7024608501118569,1.109906556305177,Weak
+"education=Some-college, work_hours=Full-Time(20-40h)",income=<=50K,0.11267792561133415,0.8329654157468727,1.1092097673836874,Weak
+"education=HS-grad, workclass=Private, sex=Male","income=<=50K, race=White",0.11838481701449949,0.7019476686995869,1.1090957162221153,Weak
+"age_group=Young-Adult(26-35), workclass=Private, income=<=50K",work_hours=Full-Time(20-40h),0.117787584193238,0.6828236199269091,1.1086365932757158,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35), income=<=50K",workclass=Private,0.117787584193238,0.8185381600184459,1.1080633131870259,Weak
+"sex=Female, work_hours=Full-Time(20-40h), income=<=50K, race=White",workclass=Private,0.12983177942201135,0.8179347826086957,1.1072465151384963,Weak
+"income=<=50K, marital.status=Never-married, sex=Male","race=White, workclass=Private",0.11874979262749262,0.7019023337909395,1.1065875628040551,Weak
+"education=HS-grad, income=<=50K, race=White",work_hours=Full-Time(20-40h),0.15607684395633564,0.6809496236247828,1.105593961451669,Weak
+"sex=Female, work_hours=Full-Time(20-40h)","income=<=50K, race=White",0.15873121205083116,0.6990064289888954,1.1044484803825068,Weak
+work_hours=Full-Time(20-40h),"income=<=50K, workclass=Private",0.3922824247652543,0.6369121370468136,1.1038467451669876,Weak
+"income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.3922824247652543,0.6798734905117884,1.1038467451669876,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), sex=Male",income=<=50K,0.11692491456252696,0.826454033771107,1.1005389530255554,Weak
+"age_group=Young-Adult(26-35), race=White","income=<=50K, workclass=Private",0.1429045422874017,0.6339417132764203,1.0986986369429577,Weak
+"education=HS-grad, race=White",income=<=50K,0.2292046849596868,0.8228707564026205,1.0957673188361499,Weak
+"work_hours=Full-Time(20-40h), race=White, workclass=Private",income=<=50K,0.3219748498623047,0.8225122902186812,1.0952899710555752,Weak
+"education=Some-college, workclass=Private","income=<=50K, race=White",0.1151332160987425,0.692891373801917,1.0947865328972988,Weak
+"relationship=Not-in-family, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.11921430704402933,0.6739823672856875,1.094281881572124,Weak
+"sex=Female, work_hours=Full-Time(20-40h), income=<=50K",workclass=Private,0.16510169547762035,0.8067444876783398,1.092098100706858,Weak
+"income=>50K, work_hours=Overtime(40-60h)",race=White,0.10425030691131093,0.9384707287933095,1.091562569276843,Weak
+"work_hours=Full-Time(20-40h), race=White","income=<=50K, workclass=Private",0.3219748498623047,0.6298026998961579,1.0915252197912768,Weak
+"age_group=Young-Adult(26-35), workclass=Private",income=<=50K,0.17250074654102657,0.8189981096408316,1.0906103488916636,Weak
+"sex=Female, income=<=50K, race=White",workclass=Private,0.1847771989780683,0.805350686912509,1.0902112986370873,Weak
+"income=<=50K, marital.status=Never-married","race=White, workclass=Private",0.2120176515478284,0.691483605670382,1.090161865946521,Weak
+"education=Some-college, workclass=Private",income=<=50K,0.1359700056405322,0.8182907348242812,1.089668380544736,Weak
+"income=<=50K, workclass=Private, marital.status=Never-married",work_hours=Full-Time(20-40h),0.17117356249377882,0.6707840332856585,1.0890890469857493,Weak
+"income=<=50K, age_group=Middle-Aged(36-45)",work_hours=Full-Time(20-40h),0.11068714954046252,0.6698795180722891,1.0876204705694512,Weak
+"work_hours=Full-Time(20-40h), age_group=Young-Adult(26-35)","income=<=50K, race=White",0.11486777928929294,0.6881335718545021,1.087269081107357,Weak
+"education=HS-grad, sex=Male","income=<=50K, race=White",0.15352201466538373,0.687518573551263,1.0862973676677072,Weak
+"relationship=Not-in-family, income=<=50K, marital.status=Never-married",workclass=Private,0.10713693221407479,0.8012406947890819,1.0846475610963053,Weak
+"work_hours=Full-Time(20-40h), workclass=Private","income=<=50K, race=White",0.3219748498623047,0.6843924113125045,1.0813579493865044,Weak
+"education=HS-grad, income=<=50K",workclass=Private,0.21772454295099372,0.7984911170601119,1.080925430159662,Weak
+"education=HS-grad, income=<=50K, race=White",workclass=Private,0.1829855005142838,0.7983497394325418,1.080734045847888,Weak
+"sex=Female, income=<=50K",workclass=Private,0.22933740336441155,0.7980602701766539,1.080342188414219,Weak
+"relationship=Not-in-family, income=<=50K, race=White, work_hours=Full-Time(20-40h)",workclass=Private,0.1011977836026411,0.7973856209150327,1.0794289089453006,Weak
+"education=HS-grad, workclass=Private, sex=Male",income=<=50K,0.13669995686651845,0.81054495376746,1.0793537914371705,Weak
+"age_group=Young-Adult(26-35), income=<=50K",work_hours=Full-Time(20-40h),0.14389993032283752,0.6644706603339973,1.0788386161615227,Weak
+"age_group=Young-Adult(26-35), race=White, income=<=50K",workclass=Private,0.1429045422874017,0.796854764107308,1.078710282762763,Weak
+"age_group=Young-Adult(26-35), income=<=50K",workclass=Private,0.17250074654102657,0.7965374597824422,1.0782807447171678,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, marital.status=Never-married","race=White, workclass=Private",0.13852483493148413,0.6836417226133945,1.0777987067973582,Weak
+age_group=Young-Adult(26-35),income=<=50K,0.21656325690965195,0.8090987975703483,1.0774280325176833,Weak
+"relationship=Husband, income=>50K, workclass=Private, sex=Male",race=White,0.11300972162314608,0.9247895737170784,1.0756496203403452,Weak
+"income=>50K, workclass=Private, relationship=Husband",race=White,0.11300972162314608,0.9247895737170784,1.0756496203403452,Weak
+"relationship=Husband, marital.status=Married-civ-spouse, income=>50K, workclass=Private",race=White,0.1129433624207837,0.9247487095897854,1.075602090086699,Weak
+"workclass=Private, relationship=Husband, sex=Male, marital.status=Married-civ-spouse, income=>50K",race=White,0.1129433624207837,0.9247487095897854,1.075602090086699,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, race=White",workclass=Private,0.3219748498623047,0.7943680419122463,1.0753439819975383,Weak
+"race=White, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.3219748498623047,0.6622986622986624,1.0753121469061784,Weak
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private, sex=Male",race=White,0.11344105643850161,0.9243038659097053,1.0750846794787206,Weak
+"education=Some-college, race=White, workclass=Private",income=<=50K,0.1151332160987425,0.8069767441860466,1.074602222110337,Weak
+"education=HS-grad, income=<=50K, sex=Male",work_hours=Full-Time(20-40h),0.11692491456252696,0.6615355734935235,1.0740731912687231,Weak
+"work_hours=Overtime(40-60h), income=<=50K, sex=Male",race=White,0.11098576595109327,0.9232680099365167,1.0738798453024343,Weak
+"age_group=Youth(<=25), income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.10829821825541656,0.6612641815235007,1.0736325576112047,Weak
+"relationship=Not-in-family, income=<=50K",work_hours=Full-Time(20-40h),0.15116626298151897,0.6611522275431723,1.073450788446031,Weak
+"income=<=50K, marital.status=Never-married",work_hours=Full-Time(20-40h),0.20262782441355054,0.6608592143707391,1.0729750504724296,Weak
+"relationship=Not-in-family, race=White, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.1011977836026411,0.6607452339688042,1.0727899911967782,Weak
+"income=>50K, workclass=Private, sex=Male",race=White,0.12707787252397226,0.922224897664339,1.0726665711139824,Weak
+work_hours=Full-Time(20-40h),income=<=50K,0.49600185805766617,0.8053116414372677,1.072384905283339,Weak
+income=<=50K,work_hours=Full-Time(20-40h),0.49600185805766617,0.6604957363142314,1.072384905283339,Weak
+"age_group=Young-Adult(26-35), workclass=Private","income=<=50K, race=White",0.1429045422874017,0.678481411468179,1.072018414691452,Weak
+"race=White, age_group=Young-Adult(26-35), workclass=Private",income=<=50K,0.1429045422874017,0.8048962810689592,1.0718317949515026,Weak
+"work_hours=Full-Time(20-40h), income=<=50K",workclass=Private,0.3922824247652543,0.7908890226771021,1.0706343987812246,Weak
+"income=>50K, relationship=Husband",race=White,0.17333023657055643,0.9202043332746169,1.0703163939705032,Weak
+"income=>50K, relationship=Husband, sex=Male",race=White,0.17333023657055643,0.9202043332746169,1.0703163939705032,Weak
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband",race=White,0.17319751816583165,0.9201480698043364,1.0702509522936436,Weak
+"marital.status=Married-civ-spouse, income=>50K, relationship=Husband, sex=Male",race=White,0.17319751816583165,0.9201480698043364,1.0702509522936436,Weak
+"marital.status=Married-civ-spouse, income=>50K, workclass=Private",race=White,0.12651381930389197,0.919903498190591,1.0699664839443588,Weak
+"marital.status=Married-civ-spouse, income=>50K, sex=Male",race=White,0.17386111018945552,0.9197823415832894,1.069825563174543,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.11805302100268755,0.658888888888889,1.0697760180047529,Weak
+"relationship=Not-in-family, income=<=50K, work_hours=Full-Time(20-40h)",workclass=Private,0.11921430704402933,0.7886303775241439,1.0675768481944024,Weak
+"income=>50K, sex=Male",race=White,0.19463154052888285,0.9174225836721926,1.0670808601920427,Weak
+"income=>50K, workclass=Private",race=White,0.14814691927403031,0.916085350841198,1.0655254858367886,Weak
+education=Some-college,income=<=50K,0.17697999270048775,0.7998200629779578,1.065072101713987,Weak
+education=Some-college,"income=<=50K, workclass=Private",0.1359700056405322,0.6144849302744039,1.0649776488522287,Weak
+"marital.status=Married-civ-spouse, income=>50K",race=White,0.1943329241182521,0.9155854306706268,1.064944014162628,Weak
+"education=HS-grad, race=White, workclass=Private, sex=Male",income=<=50K,0.11838481701449949,0.7994622451265965,1.0645956172787738,Weak
+education=Some-college,"income=<=50K, race=White",0.14887687050001658,0.6728145149197781,1.0630645696024739,Weak
+"education=HS-grad, sex=Male","income=<=50K, workclass=Private",0.13669995686651845,0.6121842496285289,1.0609902874959305,Weak
+"education=HS-grad, work_hours=Full-Time(20-40h), income=<=50K","race=White, workclass=Private",0.12870367298185076,0.672970159611381,1.0609744018688816,Weak
+"income=<=50K, workclass=Private, sex=Male",work_hours=Full-Time(20-40h),0.22718072928763397,0.6534644016033594,1.0609687873686178,Weak
+"race=White, income=<=50K, workclass=Private, marital.status=Never-married",work_hours=Full-Time(20-40h),0.13852483493148413,0.6533646322378717,1.060806801218403,Weak
+"age_group=Youth(<=25), income=<=50K",work_hours=Full-Time(20-40h),0.12020969507946515,0.653263613415074,1.0606427864416805,Weak
+income=>50K,race=White,0.22684893327582203,0.910871302957634,1.0594608752639754,Weak
+"age_group=Young-Adult(26-35), race=White",income=<=50K,0.1793357443843525,0.7955549013835738,1.0593924434586457,Weak
+age_group=Young-Adult(26-35),"income=<=50K, race=White",0.1793357443843525,0.6700136358001736,1.0586391071759598,Weak
+"education=HS-grad, income=<=50K","race=White, workclass=Private",0.1829855005142838,0.671087855926016,1.0580068467727257,Weak
+"age_group=Young-Adult(26-35), sex=Male, income=<=50K",workclass=Private,0.11141710076644878,0.7814754479869676,1.0578911483506654,Weak
+"work_hours=Overtime(40-60h), income=<=50K",race=White,0.144497163144099,0.9088063439065108,1.057059061400059,Weak
+"relationship=Not-in-family, income=<=50K","race=White, workclass=Private",0.1531570390523906,0.6698592366855318,1.0560698610904034,Weak
+"education=HS-grad, income=<=50K, sex=Male","race=White, workclass=Private",0.11838481701449949,0.6697953820161442,1.0559691906985702,Weak
+"work_hours=Full-Time(20-40h), race=White",income=<=50K,0.4053220080294635,0.7928348909657321,1.0557703697616843,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, sex=Male",workclass=Private,0.22718072928763397,0.7797517367042479,1.055557743106779,Weak
+"education=Some-college, race=White","income=<=50K, workclass=Private",0.1151332160987425,0.608985608985609,1.055446651478854,Weak
+"relationship=Not-in-family, income=<=50K, work_hours=Full-Time(20-40h)","race=White, workclass=Private",0.1011977836026411,0.6694468832309043,1.055419763231481,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, race=White, sex=Male",workclass=Private,0.1921430704402933,0.7791980624327233,1.054808228694747,Weak
+"relationship=Not-in-family, income=<=50K, race=White",workclass=Private,0.1531570390523906,0.7790717299578059,1.054637211156949,Weak
+"work_hours=Overtime(40-60h), income=<=50K, workclass=Private",race=White,0.10517933574438436,0.9064912782384902,1.0543663412638875,Weak
+"education=HS-grad, sex=Male",income=<=50K,0.1767477354922194,0.7915304606240714,1.0540333386095033,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, sex=Male",work_hours=Full-Time(20-40h),0.10298948206642557,0.6463973344439817,1.0494946540326007,Weak
+"education=Some-college, race=White",income=<=50K,0.14887687050001658,0.7874692874692875,1.0486253194466864,Weak
+"relationship=Not-in-family, income=<=50K, race=White",work_hours=Full-Time(20-40h),0.1269119745180663,0.6455696202531646,1.0481507722248629,Weak
+"age_group=Young-Adult(26-35), sex=Male","income=<=50K, workclass=Private",0.11141710076644878,0.6045004500450045,1.047673321673743,Weak
+"age_group=Youth(<=25), income=<=50K, race=White",work_hours=Full-Time(20-40h),0.10242542884634527,0.6451410658307211,1.0474549686511934,Weak
+"relationship=Not-in-family, income=<=50K",workclass=Private,0.17688045389694415,0.7736177622986503,1.0472541204598915,Weak
+"education=HS-grad, income=<=50K, sex=Male",workclass=Private,0.13669995686651845,0.773418434390839,1.0469842882727947,Weak
+"education=Some-college, income=<=50K, race=White",workclass=Private,0.1151332160987425,0.7733452195230667,1.0468851765723008,Weak
+"age_group=Young-Adult(26-35), sex=Male","income=<=50K, race=White",0.12203457314443081,0.6621062106210621,1.046145168121006,Weak
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.10086598759082915,0.6442042805679169,1.0459339983858456,Weak
+"workclass=Private, relationship=Husband, sex=Male, marital.status=Married-civ-spouse, income=<=50K",work_hours=Full-Time(20-40h),0.10083280798964797,0.6441288681644765,1.0458115583477432,Weak
+"relationship=Husband, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.10089916719201035,0.6438704213423672,1.0453919425113185,Weak
+"income=<=50K, relationship=Husband",race=White,0.20216330999701385,0.8986725663716815,1.0452721703410044,Weak
+"relationship=Husband, income=<=50K, workclass=Private, sex=Male",work_hours=Full-Time(20-40h),0.10086598759082915,0.6437950021177468,1.045269491398307,Weak
+"income=<=50K, relationship=Husband, sex=Male",race=White,0.20213013039583264,0.8986576191178639,1.045254784755839,Weak
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband",race=White,0.20199741199110788,0.8985977859778599,1.0451851910924175,Weak
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband, sex=Male",race=White,0.20196423238992667,0.8985828166519043,1.045167779834507,Weak
+"education=HS-grad, race=White, sex=Male","income=<=50K, workclass=Private",0.11838481701449949,0.6028045277918567,1.0447340806853807,Weak
+"work_hours=Full-Time(20-40h), workclass=Private, sex=Male","income=<=50K, race=White",0.1921430704402933,0.6611485329375499,1.0446320122781032,Weak
+"education=HS-grad, income=<=50K, race=White, sex=Male",workclass=Private,0.11838481701449949,0.7711259995677544,1.0438809962707758,Weak
+"marital.status=Married-civ-spouse, race=White, income=<=50K, workclass=Private",work_hours=Full-Time(20-40h),0.10113142440027871,0.6427667650780261,1.0436000394702705,Weak
+"work_hours=Overtime(40-60h), income=<=50K","race=White, workclass=Private",0.10517933574438436,0.6615191986644408,1.042921333292231,Weak
+"marital.status=Married-civ-spouse, income=<=50K, sex=Male",race=White,0.20471813928796576,0.8965417029933159,1.0427937012394084,Weak
+"income=<=50K, marital.status=Never-married, sex=Male",work_hours=Full-Time(20-40h),0.10863001426722851,0.6420866836634636,1.0424958551383467,Weak
+"age_group=Young-Adult(26-35), workclass=Private, sex=Male",income=<=50K,0.11141710076644878,0.7820214252445271,1.0413707301482262,Weak
+"income=<=50K, race=White, marital.status=Never-married",work_hours=Full-Time(20-40h),0.16191645376422575,0.641345774740439,1.0412929108927487,Weak
+"education=HS-grad, race=White, sex=Male",income=<=50K,0.15352201466538373,0.781719885115729,1.0409691873592963,Weak
+"work_hours=Full-Time(20-40h), workclass=Private, sex=Male",income=<=50K,0.22718072928763397,0.7817102408950793,1.0409563447327705,Weak
+"age_group=Young-Adult(26-35), income=<=50K","race=White, workclass=Private",0.1429045422874017,0.6598743680098055,1.040328167466,Weak
+workclass=Private,income=<=50K,0.5769932645409602,0.7810815666546892,1.0401191771928457,Weak
+income=<=50K,workclass=Private,0.5769932645409602,0.7683471037865064,1.0401191771928457,Weak
+"education=Some-college, income=<=50K",workclass=Private,0.1359700056405322,0.7682789651293587,1.0400269372095645,Weak
+"age_group=Young-Adult(26-35), race=White, income=<=50K",work_hours=Full-Time(20-40h),0.11486777928929294,0.6405180388529139,1.0399489938581035,Weak
+workclass=Private,"income=<=50K, race=White",0.48614751650685156,0.658102766798419,1.0398196219416802,Weak
+"income=<=50K, race=White",workclass=Private,0.48614751650685156,0.7681258191349933,1.03981962194168,Weak
+"income=<=50K, race=White",work_hours=Full-Time(20-40h),0.4053220080294635,0.6404193971166449,1.0397888385335647,Weak
+work_hours=Full-Time(20-40h),"income=<=50K, race=White",0.4053220080294635,0.6580832839519475,1.0397888385335645,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, sex=Male","race=White, workclass=Private",0.1921430704402933,0.6594920851839199,1.0397254776041303,Weak
+"workclass=Private, relationship=Husband, income=<=50K",race=White,0.13991837818109426,0.8928647046368833,1.038516877626236,Weak
+"relationship=Husband, income=<=50K, workclass=Private, sex=Male",race=White,0.13988519857991308,0.8928420160948751,1.0384904879238748,Weak
+"relationship=Husband, marital.status=Married-civ-spouse, income=<=50K, workclass=Private",race=White,0.13978565977636948,0.8927738927738927,1.0384112517101094,Weak
+"workclass=Private, relationship=Husband, sex=Male, marital.status=Married-civ-spouse, income=<=50K",race=White,0.1397524801751883,0.8927511657481983,1.0383848172462546,Weak
+"age_group=Youth(<=25), income=<=50K, marital.status=Never-married",work_hours=Full-Time(20-40h),0.10053419157901722,0.6391056739084582,1.0376558695214686,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private, sex=Male",race=White,0.1418427950496035,0.8902540608079967,1.0354803619439725,Weak
+"race=White, income=<=50K, workclass=Private, sex=Male",work_hours=Full-Time(20-40h),0.1921430704402933,0.6375646812727073,1.0351539044808558,Weak
+"education=Some-college, income=<=50K",work_hours=Full-Time(20-40h),0.11267792561133415,0.6366704161979752,1.0337019702521562,Weak
+occupation=Craft-repair,income=<=50K,0.10342081688178108,0.7744099378881987,1.0312349718558043,Weak
+"marital.status=Married-civ-spouse, income=<=50K",race=White,0.2253890308238495,0.8865831375619944,1.0312106044682365,Weak
+"age_group=Young-Adult(26-35), sex=Male",income=<=50K,0.14257274627558977,0.7735373537353736,1.0300730042075916,Weak
+"work_hours=Full-Time(20-40h), race=White, workclass=Private, sex=Male",income=<=50K,0.1921430704402933,0.7724423102574363,1.028614800903498,Weak
+"work_hours=Full-Time(20-40h), income=>50K",race=White,0.10590928697037062,0.8832318760376315,1.0273126548278086,Weak
+"education=Some-college, income=<=50K","race=White, workclass=Private",0.1151332160987425,0.650543682039745,1.0256178287909123,Weak
+"income=<=50K, sex=Male","race=White, workclass=Private",0.3013703175287833,0.6500858860578299,1.0248960882929818,Weak
+"work_hours=Full-Time(20-40h), income=<=50K","race=White, workclass=Private",0.3219748498623047,0.6491404107298148,1.0234054945329227,Weak
+"marital.status=Married-civ-spouse, income=<=50K, workclass=Private",race=White,0.15733766880122102,0.8781481481481482,1.0213996232261902,Weak
+income=<=50K,"race=White, workclass=Private",0.48614751650685156,0.6473733044669288,1.020619554497503,Weak
+"race=White, workclass=Private",income=<=50K,0.48614751650685156,0.766438248679186,1.020619554497503,Weak
+"income=<=50K, sex=Male",work_hours=Full-Time(20-40h),0.29135007797206275,0.6284712281706268,1.0203897185710566,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband",race=White,0.1204419522877335,0.8755426917510853,1.018369141196587,Weak
+"marital.status=Married-civ-spouse, income=<=50K, relationship=Husband, work_hours=Full-Time(20-40h)",race=White,0.12040877268655231,0.8755126658624849,1.0183342172132384,Weak
+"work_hours=Full-Time(20-40h), income=<=50K, relationship=Husband, sex=Male",race=White,0.12040877268655231,0.8755126658624849,1.0183342172132384,Weak
+"relationship=Husband, sex=Male, marital.status=Married-civ-spouse, work_hours=Full-Time(20-40h), income=<=50K",race=White,0.12037559308537112,0.8754826254826256,1.0182992763746856,Weak
+"age_group=Young-Adult(26-35), race=White, sex=Male",income=<=50K,0.12203457314443081,0.7643391521197008,1.0178243143081191,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h), sex=Male",race=White,0.12230000995388035,0.8728392138290314,1.015224647483528,Weak
+"income=<=50K, sex=Male",workclass=Private,0.3476558611765487,0.7499284282851417,1.0151856315166137,Weak
+"marital.status=Married-civ-spouse, income=<=50K",work_hours=Full-Time(20-40h),0.15873121205083116,0.6243800574262596,1.0137472688019198,Weak
+"sex=Female, income=<=50K","race=White, workclass=Private",0.1847771989780683,0.6429973444175038,1.0137206132447112,Weak
+"income=<=50K, sex=Male",race=White,0.4034639503633166,0.870312052676782,1.0122852329278147,Weak
+"income=<=50K, race=White, sex=Male",workclass=Private,0.3013703175287833,0.7469572368421052,1.0111634998735273,Weak
+"education=HS-grad, income=<=50K, sex=Male",race=White,0.15352201466538373,0.8685939553219448,1.0102868639799358,Weak
+"age_group=Youth(<=25), income=<=50K, workclass=Private",race=White,0.14200869305550948,0.86709886547812,1.0085478815469688,Weak
+"income=<=50K, workclass=Private, sex=Male",race=White,0.3013703175287833,0.8668639053254437,1.0082745925672871,Weak
+"education=HS-grad, income=<=50K, workclass=Private, sex=Male",race=White,0.11838481701449949,0.8660194174757283,1.0072923442150732,Weak
+"relationship=Not-in-family, income=<=50K, workclass=Private",race=White,0.1531570390523906,0.8658788219846183,1.007128813514758,Weak
+"age_group=Young-Adult(26-35), income=<=50K, race=White",sex=Male,0.12203457314443081,0.6804810360777058,1.0070223876237836,Weak
+"age_group=Youth(<=25), income=<=50K, workclass=Private, marital.status=Never-married",race=White,0.12120508311490095,0.8656398104265403,1.0068508122277515,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)",workclass=Private,0.11805302100268755,0.7437290969899666,1.006793534593092,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)",race=White,0.137131291681874,0.8639214046822743,1.0048520845831685,Weak
+"marital.status=Married-civ-spouse, income=<=50K, work_hours=Full-Time(20-40h)","race=White, workclass=Private",0.10113142440027871,0.637123745819398,1.0044605626013934,Weak
+"age_group=Youth(<=25), income=<=50K",race=White,0.15876439165201234,0.8627839884601515,1.0035291227308005,Weak
+"age_group=Youth(<=25), income=<=50K, marital.status=Never-married",race=White,0.13553867082517668,0.8616325669689939,1.0021898709431347,Weak
+"work_hours=Full-Time(20-40h), sex=Male","income=<=50K, race=White",0.24659079597863234,0.6341838040788463,1.0020270338732555,Weak
+"relationship=Not-in-family, income=<=50K, marital.status=Never-married",race=White,0.1151663956999237,0.8612903225806452,1.001791796552102,Weak
+"sex=Female, work_hours=Full-Time(20-40h), income=<=50K","race=White, workclass=Private",0.12983177942201135,0.6344033722438392,1.0001717443143312,Weak
+"relationship=Not-in-family, income=<=50K",race=White,0.19658913699857328,0.8598171528080104,1.000078309990762,Weak
